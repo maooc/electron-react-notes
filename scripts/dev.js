@@ -1,4 +1,4 @@
-const { spawn } = require('child_process');
+import { spawn } from 'child_process';
 
 // Start Vite dev server
 const vite = spawn('npx', ['vite'], {
