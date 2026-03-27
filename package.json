@@ -5,7 +5,7 @@
   "type": "module",
   "main": "dist-electron/main.cjs",
   "scripts": {
-    "dev": "npm run build-electron && node scripts/dev.js",
+    "dev": "npm run build-electron && node scripts/dev.cjs",
     "build": "tsc -b && vite build && npm run build-electron",
     "build-electron": "tsc electron/main.ts electron/preload.ts --outDir dist-electron --module commonjs --target es2020 --esModuleInterop --skipLibCheck && mv dist-electron/main.js dist-electron/main.cjs 2>/dev/null || true",
     "electron": "electron . --no-sandbox",
